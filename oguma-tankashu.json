@@ -23,11 +23,13 @@
    "url": "https://www.aozora.gr.jp/cards/000124/card651.html"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 366
+ },
  "blocks": [
   {
    "id": "oguma-tankashu-000001",
@@ -6098,7 +6100,7 @@
   "blocks": 366,
   "chars": 9684,
   "poems": 358,
-  "yaku": 0,
+  "yaku": 366,
   "editions": 1,
   "updated": "2026-11-21",
   "updated_at": "2026-11-21T19:19:24+09:00"
